@@ -1,4 +1,4 @@
-# SecureFlow
+# nlp-dlp
 # NLP-Based DLP (Data Loss Prevention)
 
 A Chrome extension that detects sensitive data in real-time as you type, powered by a fine-tuned DistilBERT NER model. Built to prevent accidental data leaks before you hit send.
